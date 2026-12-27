@@ -235,3 +235,7 @@ When ready to launch, ensure you have:
 ---
 
 Built with ❤️ for healthier choices.
+
+## Hosting
+
+The site runs on Cloudflare Workers static assets (`wrangler.jsonc`). Cloudflare runs `npx wrangler@4 deploy` on every push to `main`. Files that should not be public are listed in `.assetsignore`.
